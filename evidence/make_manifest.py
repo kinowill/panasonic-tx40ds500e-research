@@ -1,30 +1,48 @@
 ﻿#!/usr/bin/env python3
-"""Regenerate evidence/manifest.csv from the repository contents.
+"""Regenerate evidence/manifest.csv from the Git index.
 
-Run from anywhere:
+Using the index (not the working tree) makes hashes independent of
+Windows CRLF checkout settings. Stage files before running:
+
+  git add .
   python evidence/make_manifest.py
+  git add evidence/manifest.csv
 """
 
 import csv
 import hashlib
 import os
+import subprocess
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXCLUDE_DIRS = {".git", "__pycache__", "venv", ".venv", ".pytest_cache", ".mypy_cache"}
-EXCLUDE_FILES = {"manifest.csv"}
+EXCLUDE = {"evidence/manifest.csv"}
+
+
+def git(*args):
+    return subprocess.check_output(["git", "-C", ROOT, *args])
 
 
 def main():
+    try:
+        names = git("ls-files", "-z").split(b"\x00")
+    except Exception as exc:
+        print("git ls-files failed:", exc, file=sys.stderr)
+        return 2
+
     rows = []
-    for base, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d not in EXCLUDE_DIRS]
-        for name in files:
-            if name in EXCLUDE_FILES:
-                continue
-            path = os.path.join(base, name)
-            rel = os.path.relpath(path, ROOT).replace("\\", "/")
-            digest = hashlib.sha256(open(path, "rb").read()).hexdigest().upper()
-            rows.append((rel, os.path.getsize(path), digest))
+    for raw in names:
+        if not raw:
+            continue
+        rel = raw.decode("utf-8", "replace").replace("\\", "/")
+        if rel in EXCLUDE:
+            continue
+        try:
+            data = git("show", ":" + rel)
+        except subprocess.CalledProcessError:
+            print("skip (not in index):", rel, file=sys.stderr)
+            continue
+        rows.append((rel, len(data), hashlib.sha256(data).hexdigest().upper()))
 
     rows.sort()
     out = os.path.join(ROOT, "evidence", "manifest.csv")
@@ -33,7 +51,8 @@ def main():
         writer.writerow(["relative_path", "size_bytes", "sha256"])
         writer.writerows(rows)
     print("wrote", out, "rows", len(rows))
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
