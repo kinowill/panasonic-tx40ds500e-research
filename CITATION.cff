@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this research, cite the repository and the firmware version."
+title: "Panasonic TX-40DS500E (KM29E, PEAKS/sLD8A) native system research"
+version: "1.0.0"
+date-released: "2026-12-09"
+authors:
+  - family-names: "kinowill"
+    name: "kinowill and contributors"
+repository-code: "https://github.com/kinowill/panasonic-tx40ds500e-research"
+license: "MIT"
+license-url: "https://github.com/kinowill/panasonic-tx40ds500e-research/blob/main/LICENSE"
+abstract: >-
+  Documentation and read-only tools for the Panasonic TX-40DS500E /
+  TX-40DSU501 (KM29E, PEAKS/sLD8A, firmware 3.040): SDDL.SEC container,
+  fma5 zlib/UFS2 format, boot chain, runtime identity, administration
+  surfaces, application manifests, network services and firmware signature.
+  No proprietary firmware, keys or manuals are included.
+keywords:
+  - Panasonic
+  - VIERA
+  - PEAKS
+  - sLD8A
+  - KM29E
+  - TX-40DS500E
+  - firmware
+  - reverse engineering
+  - FreeBSD
+  - UFS2
+  - JFFS2

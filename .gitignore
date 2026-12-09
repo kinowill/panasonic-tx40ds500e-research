@@ -1,0 +1,57 @@
+# Proprietary firmware and extracted artifacts
+*.SEC
+*.sec
+*.bin
+*.img
+*.tar
+*.zip
+*.pkg
+*.apk
+firmware/
+extracted/
+payloads/
+rootfs/
+ufs/
+jffs2/
+
+# Keys, certificates and secrets
+*.pem
+*.der
+*.p12
+*.pfx
+*.key
+*.crt
+*master_key*
+*crypto_key*
+*sig_key*
+*vc_sec_param*
+
+# Logs and local evidence
+logs/
+*.log
+*.jsonl
+evidence/private/
+
+# Personal data
+*.pcap
+*.pcapng
+*.har
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local config
+.env
+.env.*

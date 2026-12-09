@@ -1,0 +1,92 @@
+{
+  "target": {
+    "model": "Panasonic TX-40DS500E",
+    "sibling": "TX-40DSU501",
+    "chassis": "KM29E",
+    "firmware": "3.040",
+    "build": "GBL16SLD8A",
+    "platform": "Panasonic IPP/PEAKS sLD8A",
+    "os": "FreeBSD big-endian",
+    "elf_machine": "0x1040",
+    "elf_flags": "0x00034000"
+  },
+  "findings": [
+    {
+      "id": "fma5-format",
+      "status": "verified",
+      "summary": "fma5 is 54,528 independent zlib streams of 4,096 bytes, decoding to a 223,346,688-byte UFS2 image.",
+      "evidence": "docs/03-partitions.md, tools/fma5_decompress.py",
+      "not_shared": "fma5 image and extracted files"
+    },
+    {
+      "id": "sddl-signature",
+      "status": "verified",
+      "summary": "SDDL.SEC is signed with RSA-1024/PKCS#1 v1.5/SHA-1; the signature covers all but the last 128 bytes.",
+      "evidence": "docs/06-security-integrity.md, tools/sddl_signature_verify.py",
+      "not_shared": "sig_key bytes, signature, firmware"
+    },
+    {
+      "id": "runtime-root",
+      "status": "static",
+      "summary": "pwd.db gives target uid/gid 0; initrc uses USERNAME=target; the runtime is root-equivalent.",
+      "evidence": "docs/04-boot-runtime.md",
+      "not_shared": "pwd.db, extracted rootfs"
+    },
+    {
+      "id": "sash",
+      "status": "static",
+      "summary": "sash 3.4 is a full standalone shell and the interpreter of startrc; no interactive shell is exposed.",
+      "evidence": "docs/05-admin-interfaces.md",
+      "not_shared": "sash binary"
+    },
+    {
+      "id": "nrc",
+      "status": "verified",
+      "summary": "NRC on TCP 55000 is unencrypted NRC-3.00 and controls apps/keys/input, not a shell.",
+      "evidence": "docs/08-network.md",
+      "not_shared": "live logs with device address"
+    },
+    {
+      "id": "browser",
+      "status": "verified",
+      "summary": "The Viera browser can be launched via NRC and loads an arbitrary HTTP URL; file:// XHR is blocked.",
+      "evidence": "docs/08-network.md, tools/browser_probe.py",
+      "not_shared": "live logs with device address"
+    },
+    {
+      "id": "firmware-modification",
+      "status": "verified",
+      "summary": "Official firmware modification is blocked without Panasonic's private key; no private key was found.",
+      "evidence": "docs/06-security-integrity.md",
+      "not_shared": "key material and bypass methods"
+    },
+    {
+      "id": "nand-restore",
+      "status": "hypothesis",
+      "summary": "PEAKS_NANDALL is referenced by customer_download but no signed package or validated restore procedure was obtained.",
+      "evidence": "docs/09-backup-restore.md",
+      "not_shared": "NAND images and service packages"
+    },
+    {
+      "id": "fma18",
+      "status": "blocked",
+      "summary": "fma18 (/data, 90,112 KiB :c) is absent from the public payload; app_loader.js is not available.",
+      "evidence": "docs/03-partitions.md",
+      "not_shared": "fma18 image"
+    },
+    {
+      "id": "fma7",
+      "status": "partial",
+      "summary": "fma7 is JFFS2 0x911A, ~254 KiB extracted; role not fully characterized.",
+      "evidence": "docs/03-partitions.md",
+      "not_shared": "fma7 image"
+    }
+  ],
+  "safety": {
+    "flashed": false,
+    "nand_written": false,
+    "boot_modified": false,
+    "drm_tested": false,
+    "restore_validated": false
+  }
+}

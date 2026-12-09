@@ -1,0 +1,122 @@
+product_id,title,module,priority,removable,restricted,lockable,ignore_app,latest_check,boot_url,arg
+0010000100000003,Amazon Instant Video,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0010000100000003,-T -s -R
+0010000200000001,Netflix,netflix,3001,false,false,true,false,true,,-Q source_type=2
+0010000900000001,MLB.TV,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0010000900000001,-T -s -R
+0010001000000001,Dailymotion,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0010001000000001,-T -s -R
+0010001200000001,WSJ Live,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0010001200000001,-T -s -R
+0010001800000001,TuneIn,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0010001800000001,-T -s -R
+0010004800000001,GameTree TV,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0010004800000001,-T -s -R
+0020000300000001,tagesschau,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000300000001,-T -s -R
+0020000400000002,tn.cz,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000400000002,-T -s -R
+0020000400000003,VOYO.cz,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000400000003,-T -s -R
+0020000600000001,ARTE,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000600000001,-T -s -R
+0020000700000001,ipla,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000700000001,-T -s -R
+0020000800000001,"iplex.pl - darmowe filmy, bajki w jakości HD!",ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000800000001,-T -s -R
+0020000A00000005,BBC iPlayer,ajaxceplay,3001,false,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000A00000005,-T -s -R
+0020000A00000006,BBC News,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000A00000006,-T -s -R
+0020000A00000007,BBC Sport,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000A00000007,-T -s -R
+0020000D00000001,EUROSPORT,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000D00000001,-T -s -R
+0020000D00000002,Eurosport Player,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000D00000002,-T -s -R
+0020000E00000001,Bild,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020000E00000001,-T -s -R
+0020001000000001,euronews,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020001000000001,-T -s -R
+0020001200000001,CineTrailer,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020001200000001,-T -s -R
+0020001300000001,Startlap TV,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020001300000001,-T -s -R
+0020001900000001,Viewster - Finest Movies On Demand,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020001900000001,-T -s -R
+0020001B00000001,Tvigle,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020001B00000001,-T -s -R
+0020001D00000001,20 Minutos,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020001D00000001,-T -s -R
+0020001F00000001,SF Anytime,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020001F00000001,-T -s -R
+0020002000000001,Play: фильмы HD,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020002000000001,-T -s -R
+0020002400000001,Wuaki.tv,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020002400000001,-T -s -R
+0020002700000001,VKontakte,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020002700000001,-T -s -R
+0020002800000001,AUPEO! Personal Radio,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020002800000001,-T -s -R
+0020002900000001,HollyStar,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020002900000001,-T -s -R
+0020002A00000001,Wuaki.tv,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020002A00000001,-T -s -R
+0020002A00000002,Wuaki.tv,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020002A00000002,-T -s -R
+0020003B00000001,Univers NRJ,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020003B00000001,-T -s -R
+0020003C00000001,player,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020003C00000001,-T -s -R
+0020003F00000001,maxdome,ajaxceplay,3001,false,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020003F00000001,-T -s -R
+0020003F00000006,maxdome,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020003F00000006,-T -s -R
+0020004000000001,Russia. TV and Radio,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020004000000001,-T -s -R
+0020004200000001,FRANCE 24,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020004200000001,-T -s -R
+0020004300000001,RTVE.es A la Carta,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020004300000001,-T -s -R
+0020004500000001,Видео-портал Kiwi.kz,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020004500000001,-T -s -R
+0020004600000001,YV-TV - первое интернет-телевидение Казахстана,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020004600000001,-T -s -R
+0020004700000001,CHILI,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020004700000001,-T -s -R
+0020005000000001,VOYO.ro,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020005000000001,-T -s -R
+0020005100000001,Music Trava.ru,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020005100000001,-T -s -R
+0020005400000001,videociety,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020005400000001,-T -s -R
+0020005500000001,Euskal Irrati Telebista nahieran,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020005500000001,-T -s -R
+0020005600000001,OYO.hr,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020005600000001,-T -s -R
+0020005700000001,VOYO.sk,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020005700000001,-T -s -R
+0020005800000001,Clan en RTVE.es,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020005800000001,-T -s -R
+0020006000000001,MEGOGO online-cinema,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020006000000001,-T -s -R
+0020006100000001,CTC,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020006100000001,-T -s -R
+0020006300000001,WATCHEVER,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020006300000001,-T -s -R
+0020006400000001,Zoomby,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020006400000001,-T -s -R
+0020006600000001,"tvzavr - фильмы, сериалы, мультики",ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020006600000001,-T -s -R
+0020007000000001,RTS Info,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020007000000001,-T -s -R
+0020007100000001,Meteonews TV,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020007100000001,-T -s -R
+0020007400000001,AMPYA Musikfernsehen,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020007400000001,-T -s -R
+0020007600000001,Deezer,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020007600000001,-T -s -R
+0020007800000001,TV3,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020007800000001,-T -s -R
+0020008300000001,KIJK,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020008300000001,-T -s -R
+0020008400000001,Pathé Thuis,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020008400000001,-T -s -R
+0020008500000001,TV5MONDE,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020008500000001,-T -s -R
+0020008800000001,TVBREAK,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020008800000001,-T -s -R
+0020008900000001,Peers.tv,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020008900000001,-T -s -R
+0020009200000001,Infinity,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020009200000001,-T -s -R
+0020009500000001,Citynews,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020009500000001,-T -s -R
+0020009700000001,enfemenino.TV,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020009700000001,-T -s -R
+0020009800000001,aufeminin.TV,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020009800000001,-T -s -R
+0020009900000001,alfemminile.TV,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020009900000001,-T -s -R
+0020010000000001,Tuba.FM - Muzyka i Radio Internetowe,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020010000000001,-T -s -R
+0020010100000001,BLOCKBUSTER,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020010100000001,-T -s -R
+0020010200000001,NPO,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020010200000001,-T -s -R
+0020010300000001,Rain TV Channel,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0020010300000001,-T -s -R
+0070000200000001,YouTube,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0070000200000001,-T -s -R -d /tmp/local_dial_data_url
+0070000B00000001,Associated Press,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0070000B00000001,-T -s -R
+0070000C00000001,AccuWeather.com,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0070000C00000001,-T -s -R
+0076000606000001,swissinfo.ch,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0076000606000001,-T -s -R
+0076002106000001,Онлайн-кинотеатр ivi.ru,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0076002106000001,-T -s -R
+0076003107000001,wybieram.tv,ajaxceplay,3001,true,false,true,false,true,/data/startup/ssl/app_loader.js?product_id=0076003107000001,-T -s -R
+0077777700140002,Web Browser,,,false,false,true,false,true,,
+0387878700000001,TV,tvplayer,,,,,,,,
+0387878700000003,TV Guide,epg_pal,1024,,,,,,,
+0387878700000009,Main Menu,menu,,,,,,,,
+0387878700000013,Recorded TV,mplayer,1280,,,,,,,-r -l
+0387878700000014,Media Server,mplayer,1280,,,true,,,,-N
+0387878700000016,VIERA Link,viera_link,,,,,,,,
+0387878700000017,Picture in Picture,multi_screen,,,,,,,,
+0387878700000027,Search,csearch,3000,,,,,,,
+0387878700000030,,,,,,,,,,
+0387878700000032,Media Player,mplayer,1280,,,,,,,-V2
+0387878700000046,Apps for Smart VIERA Disclaimer,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=disclaimer,-T -s -R
+0387878700000047,Market for Smart VIERA,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=vmarket,-T -s -R
+0387878700000048,Sponsored Ad,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=0070001200000001,-T -s -R
+0387878700000049,Mirroring,mcast_player,1280,,,,,,,
+0387878700000050,Multi Window,multi_screen,,,,,,,,
+0387878700000053,MHS Market,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=mhs_market,-T -s -R
+0387878700000057,Freetime TV Guide,btop,1024,,,,,,,-T freetime -t tv_guide
+0387878700000058,Freetime On Demand,btop,1280,,,,,,,-T freetime -t on_demand
+0387878700000059,Freetime Search TV,btop,1280,,,,,,,-T freetime -t search
+0387878700000060,Freetime Showcase,btop,1280,,,,,,,-T freetime -t show_case
+0387878700000062,Apps Market,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=app_market,-T -s -R
+0387878700000064,Screen Market,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=hs_market,-T -s -R
+0387878700000068,Market,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=mhcid_login,-T -s -R
+0387878700000069,Market,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=mhcid_error,-T -s -R
+0387878700000070,Market,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=mhcid_info,-T -s -R
+0387878700000105,Apps Market,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=app_market,-T -s -R
+0387878700140018,Clock,,,,,,,,,
+0387878700140019,Dates,,,false,false,false,true,false,,
+038787870014001A,Photo Frame,,,,,,,,,
+0387878700140020,Calendar,,,false,false,false,true,false,,
+0387878700140021,Notes,,,,,,,,,
+0387878700140023,Timer,,,,,,,,,
+0387878700140024,Event Timer,,,,,,,,,
+0387878700140034,Bookmarks,,,false,false,true,false,true,,
+0387878700140035,World Clock,,,,,,,,,
+0387878700140052,Bookmarks,,,,false,true,true,true,,
+coming_soon,(coming soon),,,false,false,false,,coming_soon,,
+installer,Install,ajaxceplay,3001,false,false,false,true,true,/data/startup/ssl/app_loader.js?product_id=installer,-T -s -R
+installing,(installing),,,false,false,false,,installing,,
+nv_full,,,,false,false,false,,nv_full,,

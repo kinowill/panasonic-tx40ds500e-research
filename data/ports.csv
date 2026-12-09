@@ -1,0 +1,10 @@
+port,protocol,state,role
+7501,tcp,open,DLNA/media
+55000,tcp,open,"NRC, DMS, DMR"
+55100,tcp,open,application/vector socket
+55101,tcp,open,unknown; sends 00000001 on connect
+55200,tcp,open,event server
+80,tcp,closed,-
+443,tcp,closed,-
+8080,tcp,closed,-
+9080,tcp,closed,-
