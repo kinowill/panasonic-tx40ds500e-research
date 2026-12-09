@@ -17,6 +17,7 @@ Read in this order:
 13. `12-next-steps.md` — roadmap for the next researcher.
 14. `13-field-checklist.md` — practical checklist before touching a TV.
 15. `14-faq.md` — quick answers for newcomers.
+16. `15-glossary.md` — terms and abbreviations.
 
 Shortcuts:
 

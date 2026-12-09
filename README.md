@@ -2,6 +2,10 @@
 
 Documentation and reproducible analysis of the Panasonic TX-40DS500E / TX-40DSU501 (KM29E chassis, PEAKS/sLD8A platform, firmware 3.040).
 
+[![No firmware included](https://img.shields.io/badge/firmware-not%20included-red)](#what-this-repository-does-not-contain)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+[![Docs: CC BY-SA 4.0](https://img.shields.io/badge/docs-CC%20BY--SA%204.0-lightgrey)](LICENSE-DOCS)
+
 This repository is a **research notebook and toolkit**, not a firmware distribution and not a jailbreak. It documents what was verified on an owned TV and in an official firmware archive, what was only observed statically, and what could not be shared for legal or safety reasons.
 
 > **No firmware, extracted root filesystem, service manual, private key, certificate bundle, DRM secret or personal device data is included.**
@@ -70,6 +74,7 @@ docs/
   12-next-steps.md            roadmap for the next researcher
   13-field-checklist.md       practical checklist before touching a TV
   14-faq.md                   quick answers for newcomers
+  15-glossary.md              terms and abbreviations
 
 tools/
   README.md                   tool usage and dependencies

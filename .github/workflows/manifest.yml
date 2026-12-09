@@ -1,0 +1,20 @@
+name: manifest
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Byte-compile tools
+        run: python -m py_compile tools/*.py
+      - name: Regenerate evidence manifest
+        run: python evidence/make_manifest.py
+      - name: Fail if manifest is stale
+        run: git diff --exit-code evidence/manifest.csv
